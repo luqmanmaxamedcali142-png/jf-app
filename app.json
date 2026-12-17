@@ -6,6 +6,12 @@
     "orientation": "portrait",
     "android": {
       "package": "com.luqman.jfapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "21ca9d52-715a-45ac-87d3-78d881374cb1"
+      }
     }
   }
 }
+
